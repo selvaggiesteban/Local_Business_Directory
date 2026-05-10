@@ -1,60 +1,46 @@
-# Sub-Agent Development Workspace
-![Sub-Agent Status](https://img.shields.io/badge/Status-Operational-brightgreen?style=for-the-badge)
-![Author](https://img.shields.io/badge/Author-Esteban_Selvaggi-blue?style=for-the-badge)
-![Tech](https://img.shields.io/badge/Core-Autonomous_Agents-blueviolet?style=for-the-badge)
+# Subagent-Driven Development (SADD)
+![SADD Status](https://img.shields.io/badge/Status-Operational-brightgreen?style=for-the-badge)
 
-## 🧠 The Mission: "Autonomous Intelligence at Scale"
-This repository is the central hub for **Autonomous Sub-Agents** and **Advanced Intelligence Tools**. We build specialized entities designed to perform complex digital tasks—from SEO content strategy to competitive web intelligence—with minimal human intervention.
+## 🤖 El Futuro de la Automatización: "Flotas de Agentes Especializados"
+Bienvenido al repositorio maestro de **Subagent-Driven Development (SADD)**. Este framework define una arquitectura de orquestación donde la inteligencia no reside en un solo modelo monolítico, sino en una flota de sub-agentes autónomos, altamente especializados y con capacidades operativas quirúrgicas.
 
-Each module represents a self-contained intelligence agent capable of being deployed as part of a larger orchestrator or as a standalone service.
+Este ecosistema permite la ejecución masiva de tareas complejas (SEO, Scraping, Marketing Automation) mediante la delegación estratégica, minimizando el consumo de contexto y maximizando la precisión técnica.
 
 ---
 
-## 🤖 The Agent Fleet
+## 🏗️ Arquitectura de Agentes
+El framework se organiza en módulos de capacidad especializados:
 
-### 📈 SEO & Content Manager
-*   **[SEO Content Generator](./seo_manager/seo-content-generator)**: Advanced agent that scrapes, analyzes, and generates complete content strategies.
-*   **[WordPress SEO Crawler](./seo_manager/wordpress-seo-crawler)**: Proactive auditor for identifying SEO gaps and optimization paths.
+### 1. 🔍 Inteligencia y Scraping (Intelligence Layer)
+*   **SEO Agents**: Analizadores automáticos de matriz SEO y clusters de contenido.
+*   **Extraction Agents**: Motores especializados en Kompass, Páginas Amarillas y Directorios Industriales.
+*   **Data Processors**: Limpieza y normalización de leads en formatos ejecutables (JSON/CSV).
 
-### 🕵️ Web Intelligence & Scrapers
-*   **[eCommerce Research](./web_scraper/ecommercer-competitor-research)**: Competitive pricing and product landscape analysis.
-*   **[Smart Research Assistant](./web_scraper/smart-research-assistant)**: AI-powered data gathering and summarization engine.
-*   **[Lead Generation Scrapers](./web_scraper)**: Specialized tools for Kompass and Paginas Amarillas.
+### 2. 📢 Automatización de Marketing (Execution Layer)
+*   **Email Marketing Engine**: Orquestador de campañas SMTP con lógica de seguimiento dinámico.
+*   **Web Form Testers**: Agentes de validación y envío automático para formularios web.
+*   **WP-Connectors**: Controladores remotos para sincronización de sitios WordPress.
 
-### 💼 Automation & Management
-*   **[Marketing Automation](./marketing_automation)**: Industrial-grade orchestrator for campaign management and delivery.
-*   **[Accounting Dashboard](./web_designer/accounting-dashboard)**: Visual intelligence for financial data processing.
-
----
-
-## 🛡️ Security & Integrity
-*   **Environment Managed:** All agents utilize `.env` files for secure API management.
-*   **Identity Protection:** Redundant files and exposed credentials have been purged during normalization.
-*   **Standardized API:** Consistent logging and error handling across the entire fleet.
+### 3. 🛠️ Herramientas de Soporte
+*   **VPS Backup**: Utilidades robustas (Paramiko) para la gestión segura de infraestructuras críticas.
+*   **Audit Engine**: Scripts de validación de integridad para aplicaciones Laravel/Vue.
 
 ---
 
-## 🚀 Deployment
-1.  **Clone the fleet:**
-    ```bash
-    git clone https://github.com/selvaggiesteban/subagent-driven_development.git
-    ```
-2.  **Prepare an Agent:**
-    ```bash
-    cd subagent-driven_development/seo_manager/seo-content-generator
-    pip install -r requirements.txt
-    ```
-3.  **Execute:**
-    ```bash
-    python main.py
-    ```
+## 📜 Estándares de Ingeniería
+Todo el código en este repositorio sigue los **Estándares Selvaggi**:
+*   **Logic (English)**: Código fuente 100% en inglés (variables, funciones, clases).
+*   **Context (Spanish)**: Comentarios técnicos y documentación estratégica en español.
+*   **Security**: Arquitectura de confianza cero. Los secretos se gestionan estrictamente vía `.env`.
+*   **Pythonic**: Adherencia estricta a PEP 8 con tipado estático (Type Hinting).
 
 ---
 
-## 👨‍💻 Author
+## 👨‍💻 Autor
 **Esteban Selvaggi**  
-Expert in Autonomous AI, SEO Engineering, and Industrial Automation.  
-🌐 [selvaggiesteban.dev](https://selvaggiesteban.dev)
+Digital Architect & Software Engineer.  
+🌐 [selvaggiesteban.dev](https://selvaggiesteban.dev)  
+🔗 [LinkedIn](https://www.linkedin.com/in/selvaggiesteban/)
 
 ---
-*Empowering digital operations through sovereign intelligence.*
+*Diseñado para la soberanía tecnológica y la excelencia digital.*
