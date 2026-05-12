@@ -13,7 +13,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 ADMIN_EMAIL: str = os.getenv('IMAP_ADMIN_EMAIL', 'selvaggi.esteban@gmail.com')
-APP_PASSWORD: str = os.getenv('IMAP_APP_PASSWORD', 'uwbaiazhhciaxdpu')
+APP_PASSWORD: str = os.getenv('IMAP_APP_PASSWORD', 'YOUR_APP_PASSWORD')
 
 def clean_body(text: str) -> str:
     """

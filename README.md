@@ -68,14 +68,55 @@ graph TD
 
 ---
 
-## Ejecución estratégica: prompts de comando
-SADD está pensado para que lo operés mediante directivas de alta precisión. Mirá estos ejemplos:
+## Ejecución técnica: prompts de comando (CLI)
+SADD se opera mediante directivas de consola de alta precisión. A continuación, se detallan los comandos disponibles para cada suite:
 
-### Configurar campaña de e-mail marketing
-> "SADD: iniciá el orchestrator en modo dual. Cargá contactos.db, filtrá prospectos con smtp_procesado=0 y desplegá la plantilla message.md usando las 8 cuentas smtp. Activá preflight_audit.py antes de arrancar."
+### 1. Marketing Automation & Orquestación
+*   **Orquestador Dual (SMTP + Web Forms):**
+    `python marketing_automation/orchestrator.py`
+    *Configuración vía .env: SUBJECT, MESSAGE_BODY, EMAIL_LIST, DOMAINS_LIST.*
+*   **Extracción de leads (IMAP + Trello):**
+    `python marketing_automation/data_extraction.py`
+*   **Lanzador Secuencial de Campañas:**
+    `python marketing_automation/src/e-mail_marketing_campaigns/campaign_launcher.py`
+*   **Auditoría de Conectividad (Pre-flight):**
+    `python marketing_automation/src/e-mail_marketing_campaigns/preflight_audit.py`
+*   **Monitoreo de Rebotes IMAP:**
+    `python marketing_automation/src/e-mail_marketing_campaigns/imap_bot.py`
 
-### Configurar campaña de whatsapp / messenger
-> "Agente omnicanal: escaneá la tabla main buscando leads con conflict_flag=0. Iniciá el gateway de mensajería para mandar la propuesta de diseño web a los contactos de hoy. Actualizá interaction_count al instante."
+### 2. SEO Manager & Content Factory
+*   **SEO Content Generator (Fase 1 - Extracción):**
+    `python seo_manager/seo-content-generator/seo_content_generator.py --sitemap <URL_SITEMAP> --phase 1`
+*   **SEO Content Generator (Fase 2 - IA Content):**
+    `python seo_manager/seo-content-generator/seo_content_generator.py --excel <ARCHIVO_EXCEL> --phase 2`
+*   **WordPress SEO Crawler:**
+    `python seo_manager/wordpress-seo-crawler/wordpress_seo_crawler.py <URL_SITIO> -m 100 -o reporte_seo.csv`
+
+### 3. Industrial Web Scrapers
+*   **Smart Research Assistant (Interactivo):**
+    `python web_scraper/smart-research-assistant/main.py`
+*   **Investigación de Competencia E-commerce:**
+    `python web_scraper/ecommercer-competitor-research/ecommerce_competitor_research.py`
+*   **Scraper de Kompass:**
+    `python web_scraper/kompass_web_scraper/kompass_scraper.py`
+*   **Scraper de Páginas Amarillas:**
+    `python web_scraper/paginasamarillas_web_scraper/paginasamarillas_web_scraper.py`
+*   **Crawler de Keywords Long-Tail:**
+    `python web_scraper/long-tail-keyword-crawler/src/main.py`
+
+### 4. Data Scrubbing & Mantenimiento
+*   **Limpieza Masiva de Base de Datos:**
+    `python data_scrubbing/main_scrubber.py`
+*   **Backup de Seguridad:**
+    `python data_scrubbing/db_backup.py`
+
+### 5. Web Design & Dashboards
+*   **Landing Page Generator:**
+    `python web_designer/landing-page-generator/landing-page-generator.py`
+*   **Accountly Financial Dashboard:**
+    `python web_designer/accountly/main.py`
+*   **Trello Workspace Extractor:**
+    `python trello/trello_extractor.py`
 
 ---
 
