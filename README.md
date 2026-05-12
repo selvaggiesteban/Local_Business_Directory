@@ -1,63 +1,62 @@
-# 🤖 SADD: Subagent-Driven Development
-![Status](https://img.shields.io/badge/Status-Sovereign-gold?style=for-the-badge)
-![Compliance](https://img.shields.io/badge/Compliance-CCyCN_Argentina-blue?style=for-the-badge)
-![Security](https://img.shields.io/badge/Security-Zero_Trust-green?style=for-the-badge)
+# 🏛️ SADD: Subagent-Driven Development
+### *The Sovereign Intelligence Framework for Digital Dominance*
 
-## 🏛️ Visión Arquitectónica: Orquestación de Agentes de Alto Rendimiento
-**Subagent-Driven Development (SADD)** es el ecosistema definitivo para ejecutar **automatizaciones de marketing** de alta precisión. Diseñado por **Esteban Selvaggi**, este framework integra servicios avanzados de **diseño web** y **posicionamiento web** (SEO) mediante una "Flota de Agentes Especializados". 
-
-La arquitectura permite gestionar **campañas de marketing digital** omnicanales, cubriendo desde estrategias masivas de **e-mail marketing** hasta integraciones tácticas en **messenger** y **whatsapp**. SADD transforma la infraestructura propia en una plataforma soberana para desplegar **campañas de publicidad** de alto impacto, eliminando intermediarios y maximizando la conversión mediante el control absoluto del dato.
+![Market Authority](https://img.shields.io/badge/Authority-High_Performance-gold?style=for-the-badge)
+![Compliance](https://img.shields.io/badge/Compliance-Legal_Excellence-blue?style=for-the-badge)
+![Security](https://img.shields.io/badge/Security-Zero_Trace_Architecture-green?style=for-the-badge)
 
 ---
 
-## ⚖️ Marco Legal, Ético y de Responsabilidad
-Este software para **campañas de marketing digital** se rige por una política estricta de transparencia y cumplimiento normativo.
+## 💎 Visión Ejecutiva
+**Subagent-Driven Development (SADD)** representa el pináculo de la ingeniería aplicada a las **automatizaciones de marketing**. Concebido y diseñado por **Esteban Selvaggi**, este ecosistema no es una simple colección de scripts, sino una **arquitectura de orquestación autónoma** que permite a marcas y profesionales tomar el control total de su infraestructura digital.
+
+SADD integra de forma quirúrgica el **diseño web** de alto impacto con estrategias de **posicionamiento web (SEO)** técnico, permitiendo el despliegue de **campañas de marketing digital** omnicanales que operan con la precisión de una flota de combate. Desde el **e-mail marketing** masivo hasta la comunicación directa en **messenger** y **whatsapp**, SADD es el motor que impulsa **campañas de publicidad** de alto rendimiento sin depender de ecosistemas cerrados o comisiones de terceros.
+
+---
+
+## ⚙️ Arquitectura de la Flota (The Orchestration Layer)
+El framework opera bajo un modelo de **delegación estratégica**, donde el "Comando Central" orquesta agentes especializados:
+
+*   **⚡ Marketing Automation Engine:** Orquestación masiva de **e-mail marketing** (SMTP) y prospección web mediante **automatizaciones de marketing** de última generación.
+*   **🔍 Intelligence Layer:** Scrapers industriales para la extracción de leads y análisis de **posicionamiento web** de la competencia.
+*   **📱 Omnichannel Gateway:** Integración fluida para **messenger** y **whatsapp**, cerrando el ciclo de conversión en tiempo real.
+*   **🎨 Creative Suite:** Herramientas de **diseño web** dinámico y generación de landing pages orientadas a **campañas de publicidad** de alta conversión.
+
+---
+
+## ⚖️ Marco Legal y Responsabilidad Corporativa
+El despliegue de tecnología de automatización requiere un compromiso absoluto con la ética y la ley. SADD se fundamenta en los siguientes pilares normativos:
 
 ### 1. 🛠️ Responsabilidad Laboral y Operativa
-El despliegue de **automatizaciones de marketing** se define bajo el concepto de **Aumento de Capacidad Humana**. 
-*   **Supervision Obligatoria:** El software actúa como un ejecutor de tareas delegadas en **e-mail marketing** y prospección. La responsabilidad final sobre la calidad de las **campañas de publicidad** recae en el operador.
+Este ecosistema se define técnicamente como una plataforma de **Aumento de Capacidad Humana**. 
+*   **Dirección Ejecutiva:** El software actúa como un ejecutor técnico; la dirección estratégica y la supervisión de las **campañas de marketing digital** corresponden estrictamente al operador humano.
+*   **Higiene de Datos:** SADD promueve una cultura de **Responsabilidad Laboral** donde la automatización elimina la fatiga operativa, pero exige un control de calidad constante por parte del director del proyecto.
 
-### 2. 📜 Código Civil y Comercial (CCyCN)
-SADD alinea el **posicionamiento web** y la captación de clientes con los principios del **Código Civil y Comercial de la Nación (Argentina)**:
-*   **Principio de Buena Fe:** Las estrategias de **e-mail marketing**, **messenger** y **whatsapp** operan bajo estándares de lealtad comercial.
-*   **Protección de Datos:** Se garantiza que la información recolectada para **campañas de marketing digital** se mantenga local y blindada.
+### 2. 📜 Cumplimiento Código Civil y Comercial (CCyCN)
+La arquitectura está diseñada para operar dentro del marco legal de la **República Argentina**:
+*   **Buena Fe (Art. 9 y 961):** Toda lógica de **e-mail marketing** y prospección está programada para respetar los estándares de lealtad comercial, evitando prácticas invasivas.
+*   **Responsabilidad Civil Preventiva (Art. 1710):** SADD incorpora mecanismos de auditoría (*Preflight Audits*) y limitadores de tasa (*Rate Limiters*) para prevenir daños técnicos en la infraestructura de terceros.
+*   **Soberanía de Datos (Ley 25.326):** Los activos de información se gestionan localmente, garantizando que el **posicionamiento web** no comprometa la privacidad de los usuarios.
 
 ### 3. 📑 Plataforma Contractual de Uso
-El acceso y despliegue de este código constituye una **Plataforma Contractual** implícita:
-*   **Propiedad Intelectual:** El diseño sistémico y la lógica de orquestación son propiedad soberana de **Esteban Selvaggi**.
-*   **Limitación de Responsabilidad:** El arquitecto no se responsabiliza por el uso indebido del software que contravenga las normativas locales de telecomunicaciones o marketing digital.
-*   **Confidencialidad:** La arquitectura garantiza el aislamiento de credenciales mediante el uso estricto de variables de entorno, prohibiendo la persistencia de secretos en el control de versiones.
-
----
-
-## 🏗️ Estructura del Ecosistema
-El framework se organiza en capas de capacidad:
-
-```text
-subagent-driven_development/
-├── marketing_automation/     <-- Centro de Comando (Submódulo)
-│   ├── orchestrator.py       <-- Cerebro Central
-│   └── src/
-│       └── e-mail_marketing_campaigns/  <-- Motores SMTP y Form-Tester
-├── seo_manager/              <-- Agentes de Contenido y Estrategia
-├── web_scraper/              <-- Inteligencia de Mercado (Leads)
-└── web_designer/             <-- Dashboards de Visualización
-```
+El acceso a este repositorio establece una **Plataforma Contractual** implícita de uso profesional:
+*   **Propiedad Intelectual:** La lógica de orquestación y el diseño sistémico son propiedad exclusiva de **Esteban Selvaggi**.
+*   **Blindaje de Secretos:** El sistema prohíbe la persistencia de credenciales en el código, garantizando un entorno de desarrollo seguro para **campañas de publicidad** críticas.
 
 ---
 
 ## 📜 Estándares de Ingeniería (The Selvaggi Standard)
-*   **English Logic / Spanish Context:** El código fuente (clases, métodos, variables) es 100% en inglés para interoperabilidad global. Los comentarios y el `PLAN.MD` son en español para una dirección estratégica clara.
-*   **Type Hinting:** Uso obligatorio de tipado estático en Python para garantizar la robustez molecular del sistema.
-*   **Zero Trace:** Prohibición absoluta de archivos temporales o logs con datos sensibles en el repositorio.
+*   **Technical Logic (English):** Código fuente optimizado para interoperabilidad y escalabilidad global.
+*   **Strategic Context (Spanish):** Documentación técnica y dirección estratégica en español para una gobernanza local efectiva.
+*   **Zero Trace Integrity:** Prohibición estricta de archivos temporales o residuos de datos en el control de versiones.
 
 ---
 
-## 👨‍💻 Autoría y Dirección Técnica
+## 👨‍💻 Dirección Técnica
 **Esteban Selvaggi**  
-*Digital Architect & Software Engineer*  
+*Digital Architect & Full-Stack Software Engineer*  
 🌐 [selvaggiesteban.dev](https://selvaggiesteban.dev)  
 🔗 [LinkedIn](https://www.linkedin.com/in/selvaggiesteban/)
 
 ---
-*Diseñado para la excelencia técnica, blindado por la ley.*
+*“In an era of generic tools, SADD is the handcrafted scalpel of digital marketing.”*
