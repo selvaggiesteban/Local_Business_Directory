@@ -45,6 +45,31 @@ El acceso a este repositorio establece una **Plataforma Contractual** implícita
 
 ---
 
+## 🚀 Ejecución Estratégica: Prompts de Comando (The Prompt Interface)
+SADD está diseñado para ser operado mediante directivas de alta precisión. Aquí tienes los prompts maestros para activar la flota:
+
+### ✉️ Configurar Campaña de E-mail Marketing
+> *"SADD: Inicia el `Orchestrator` en modo dual. Carga `contactos.db`, filtra prospectos con `smtp_procesado=0` y despliega la plantilla `message.md` usando las 8 cuentas SMTP rotativas. Activa `preflight_audit.py` antes del lanzamiento y genera el reporte de excelencia a las 17:00."*
+
+### 📱 Configurar Campaña de WhatsApp / Messenger
+> *"Agente Omnicanal: Escanea la tabla `main` en busca de leads con `conflict_flag=0`. Inicia el gateway de mensajería para enviar la propuesta de **diseño web** a los contactos capturados hoy. Prioriza la trazabilidad mediante `fecha_captura` y actualiza `interaction_count` en tiempo real."*
+
+### 🔍 Inteligencia de Mercado y SEO
+> *"Agente Scraper: Ejecuta el crawler en PaginasAmarillas y Kompass bajo el nicho 'Consultoras de Ingeniería'. Inyecta los resultados directamente en el CRM V2, asignando la `fuente_dato` correspondiente y activando el flag `multi_valor` si detectas dominios duplicados para revisión manual."*
+
+---
+
+## 🎯 Capacidad Operativa: ¿Qué puedes lograr con SADD?
+Este ecosistema transforma el código en resultados comerciales tangibles. Un punteo de su poder:
+
+*   **🛡️ Blindaje de Reputación:** Ejecución de auditorías IMAP automáticas para "calentar" cuentas y limpiar rebotes antes de que afecten tu entregabilidad.
+*   **🤖 Prospección Quirúrgica:** Extracción masiva de leads que no solo obtiene el email, sino que analiza la tecnología del sitio web del cliente para ofrecer **diseño web** a medida.
+*   **📈 Posicionamiento Dominante:** Sincronización automática entre los leads capturados y el generador de contenido SEO para WordPress, creando un embudo donde el cliente llega solo.
+*   **🔗 Omnicanalidad Real:** Capacidad de saltar de un correo no respondido a un mensaje táctico en WhatsApp o Messenger, manteniendo la historia clínica del lead en `contactos.db`.
+*   **📊 Auditoría Molecular:** Reportes PDF que no solo dan números, sino que analizan la "salud" de tu flota de cuentas y la integridad de tu base de datos de 111k contactos.
+
+---
+
 ## 📜 Estándares de Ingeniería (The Selvaggi Standard)
 *   **Technical Logic (English):** Código fuente optimizado para interoperabilidad y escalabilidad global.
 *   **Strategic Context (Spanish):** Documentación técnica y dirección estratégica en español para una gobernanza local efectiva.
