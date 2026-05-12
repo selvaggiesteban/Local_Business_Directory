@@ -4,23 +4,23 @@
 ![Security](https://img.shields.io/badge/Security-Zero_Trust-green?style=for-the-badge)
 
 ## 🏛️ Visión Arquitectónica: Orquestación de Agentes de Alto Rendimiento
-**Subagent-Driven Development (SADD)** no es solo un repositorio; es una arquitectura de soberanía tecnológica diseñada por **Esteban Selvaggi**. Este framework implementa una "Flota de Agentes Especializados" donde la inteligencia se atomiza en unidades operativas quirúrgicas para SEO, Scraping y Marketing Automation, eliminando la dependencia de plataformas monolíticas y centralizando el control en la infraestructura propia.
+**Subagent-Driven Development (SADD)** es el ecosistema definitivo para ejecutar **automatizaciones de marketing** de alta precisión. Diseñado por **Esteban Selvaggi**, este framework integra servicios avanzados de **diseño web** y **posicionamiento web** (SEO) mediante una "Flota de Agentes Especializados". 
+
+La arquitectura permite gestionar **campañas de marketing digital** omnicanales, cubriendo desde estrategias masivas de **e-mail marketing** hasta integraciones tácticas en **messenger** y **whatsapp**. SADD transforma la infraestructura propia en una plataforma soberana para desplegar **campañas de publicidad** de alto impacto, eliminando intermediarios y maximizando la conversión mediante el control absoluto del dato.
 
 ---
 
 ## ⚖️ Marco Legal, Ético y de Responsabilidad
-Este ecosistema de software se rige por una política estricta de transparencia y cumplimiento normativo, diseñada para blindar tanto al arquitecto como al operador.
+Este software para **campañas de marketing digital** se rige por una política estricta de transparencia y cumplimiento normativo.
 
 ### 1. 🛠️ Responsabilidad Laboral y Operativa
-El uso de la flota de sub-agentes se define bajo el concepto de **Aumento de Capacidad Humana**. 
-*   **Supervisión Obligatoria:** El software actúa como un ejecutor de tareas delegadas. La responsabilidad final sobre la calidad, el tono y la frecuencia de las comunicaciones (Email/Forms) recae en el operador humano, quien actúa como director de la flota.
-*   **Higiene Profesional:** El sistema automatiza tareas repetitivas, pero no sustituye el juicio crítico ni la ética profesional necesaria para la gestión de datos sensibles.
+El despliegue de **automatizaciones de marketing** se define bajo el concepto de **Aumento de Capacidad Humana**. 
+*   **Supervision Obligatoria:** El software actúa como un ejecutor de tareas delegadas en **e-mail marketing** y prospección. La responsabilidad final sobre la calidad de las **campañas de publicidad** recae en el operador.
 
 ### 2. 📜 Código Civil y Comercial (CCyCN)
-La arquitectura de SADD está alineada con los principios del **Código Civil y Comercial de la Nación (Argentina)**:
-*   **Principio de Buena Fe (Art. 9 y 961):** El software está programado para operar bajo estándares de lealtad comercial, evitando prácticas de spam agresivo o recolección maliciosa de datos.
-*   **Responsabilidad Civil (Art. 1710 y ss.):** El sistema implementa "Preflight Audits" y "Rate Limiters" como medidas de prevención de daños, buscando minimizar cualquier impacto negativo en la reputación de los dominios o en la infraestructura de terceros.
-*   **Protección de Datos:** Se adhiere al espíritu de la **Ley 25.326**, garantizando que las bases de datos (`contactos.db`) se mantengan locales y cifradas, sin exposición a nubes públicas no controladas.
+SADD alinea el **posicionamiento web** y la captación de clientes con los principios del **Código Civil y Comercial de la Nación (Argentina)**:
+*   **Principio de Buena Fe:** Las estrategias de **e-mail marketing**, **messenger** y **whatsapp** operan bajo estándares de lealtad comercial.
+*   **Protección de Datos:** Se garantiza que la información recolectada para **campañas de marketing digital** se mantenga local y blindada.
 
 ### 3. 📑 Plataforma Contractual de Uso
 El acceso y despliegue de este código constituye una **Plataforma Contractual** implícita:
