@@ -1,145 +1,43 @@
-# SADD: Subagent-driven development
-## La arquitectura soberana para el dominio digital y la supremacía en el mercado
+# SADD: Subagent-Driven Development Framework
 
-![Autoridad de mercado](https://img.shields.io/badge/Autoridad-Alto_rendimiento-gold?style=for-the-badge)
-![Cumplimiento](https://img.shields.io/badge/Cumplimiento-Excelencia_legal-blue?style=for-the-badge)
-![Seguridad](https://img.shields.io/badge/Seguridad-Arquitectura_zero_trace-green?style=for-the-badge)
-![ROI](https://img.shields.io/badge/ROI-Grado_corporativo-brightgreen?style=for-the-badge)
+SADD is a modular, model-agnostic operating system for AI agents. It enforces a strict separation between Agent Definitions (Skills) and Execution Logic (Scripts).
 
----
+## 🟢 Core Architecture
 
-## Resumen ejecutivo: el activo estratégico definitivo
-Subagent-driven development (SADD) no es solo código; es un activo estratégico de propiedad intelectual diseñado y desarrollado por Esteban Selvaggi. Representa una arquitectura de orquestación autónoma que fusiona la potencia de la inteligencia artificial con motores de ejecución industrial para dominar los tres pilares del éxito en el mercado: captación, conversión y posicionamiento.
+- **`core/`**: The fundamental engine providing centralized configuration, security, and the BaseBot class for all autonomous operations.
+- **`data/`**: A secured repository for memory, including lead databases, raw input files, and generated business outputs.
+- **`logs/`**: A centralized auditing layer that captures every execution trace and campaign event without cluttering the source code.
+- **`skills/`**: High-level agent personality and capability definitions written in English for seamless Large Language Model integration.
+- **`scripts/`**: A flattened suite of high-performance Python tools that handle the heavy lifting of RPA, SEO, and data analysis.
 
-Este ecosistema te permite operar con la agilidad de una startup y la fuerza de una multinacional, eliminando la dependencia de plataformas externas y centralizando toda la inteligencia en una infraestructura propia, soberana y optimizada para resultados reales.
+## 🔵 Agent Skills (Definitions)
 
----
+- **`rpa_suite.md`**: Orchestrates omnichannel outbound campaigns across Email, Facebook, and LinkedIn with human-like behavior and conversion focus.
+- **`seo_manager.md`**: Technical SEO operational intelligence for auditing websites and generating large-scale strategic content from business briefs.
+- **`web_designer.md`**: Professional guidance for creating high-conversion digital assets, interactive CRM dashboards, and financial performance reports.
+- **`web_scraper.md`**: Expert intelligence for molecular data extraction from industrial directories and AI-driven competitive market research analysis.
 
-## Arquitectura de la flota (Core product suites)
+## 🟣 Master Scripts (Execution)
 
-SADD se organiza en cuatro divisiones de alto rendimiento, orquestadas por un cerebro central para potenciar tus automatizaciones de marketing:
-
-### 1. Marketing automation suite (Automatizaciones de marketing)
-El motor de ejecución omnicanal para que domines el alcance.
-*   E-mail marketing pro: sistema de orquestación masiva con rotación de 8 capas smtp, auditoría imap en tiempo real y limpieza automática de rebotes.
-*   Web form tester: agente autónomo de prospección mediante validación y envío en formularios de contacto.
-*   Omnichannel gateway: integración estratégica para messenger y whatsapp, asegurando que no se te escape ningún lead.
-
-### 2. SEO manager & content factory (Posicionamiento web)
-La fábrica de autoridad para un posicionamiento web técnico y dominante.
-*   Aggressive content engine: generador de contenido masivo optimizado para seo, capaz de inyectar artículos en Wordpress vía wp-cli.
-*   Site auditor & crawler: herramientas de análisis profundo para identificar brechas en la competencia y mejorar tu visibilidad online.
-*   Rankmath integration: automatización de metadatos técnicos para que indexés antes que nadie.
-
-### 3. Web designer & conversion layer (Diseño web)
-Diseño web de alto impacto orientado 100% a tus resultados financieros.
-*   Accountly & dashboards: sistemas de visualización financiera y contable (Bootstrap/Chart.js) para que sigás tus métricas críticas.
-*   Landing page generator: motor de creación dinámica de sitios optimizados para campañas de publicidad de alta conversión.
-*   UX/UI optimization: arquitectura reactiva diseñada para retener al usuario y cerrar la venta.
-
-### 4. Industrial web scraper (Inteligencia de mercado)
-Tu fuente de verdad y extracción de datos para campañas de marketing digital.
-*   Industrial crawlers: motores especializados en la extracción molecular de leads desde Kompass, Paginasamarillas y Linkedin.
-*   Competitor research: análisis profundo de e-commerce para que detectés tendencias y precios de la competencia al toque.
-*   CRM V2 engine: base de datos enriquecida de 170mb con lógica de limpieza y trazabilidad total de la fuente_dato.
+- **`crm_dashboard.py`**: Unified intelligence engine that generates real-time dashboards for prospections and financial data from bank and ARCA reports.
+- **`e-mail.py`**: The ultimate email suite for DNS validation, staggered SMTP sending, deep IMAP synchronization, and automated web form submissions.
+- **`facebook.py`**: Advanced RPA tool for automated group posting with session persistence and multi-layer bot detection bypass mechanisms.
+- **`seo.py`**: Master SEO engine integrating deep technical auditing, competitor research, and Large Language Model content generation factory.
+- **`ecommerce.py`**: Specialized scraper for competitive intelligence in online stores, analyzing pricing, product structures, and market positioning.
+- **`kompass.py`**: Industrial-grade B2B data extraction tool designed to harvest high-quality corporate information from the Kompass global directory.
+- **`yellow_pages.py`**: Automated local business directory scraper optimized for extracting leads and contact information from Yellow Pages platforms.
+- **`research.py`**: AI-powered research assistant that crawls the web to generate comprehensive narrative reports and executive summaries on any niche.
+- **`keywords.py`**: Intelligent keyword laboratory for generating search combinations, analyzing competition, and harvesting SERP search suggestions.
+- **`landing_page.py`**: Automated factory for creating optimized, high-performance landing pages designed specifically for paid traffic and lead capture.
+- **`linkedin.py`**: Autonomous prospecting bot for LinkedIn that analyzes messaging threads and identifies high-value commercial interests using AI.
+- **`messenger.py`**: Automated Facebook Messenger manager that handles real-time chat interactions and extracts commercial lead data from conversations.
+- **`instagram.py`**: Social selling bot for Instagram Direct that identifies real names and interest levels from chat history to feed the CRM.
+- **`telegram.py`**: Strategic prospecting tool for Telegram that audits chat content to identify technical needs and commercial opportunities for conversion.
+- **`trello.py`**: Workspace intelligence tool that extracts project data and ideas from Trello exports to synchronize them with the core database.
+- **`whatsapp.py`**: RPA monitor for WhatsApp Web that identifies prospects from incoming messages and updates the system with verified contact identities.
+- **`google_calendar.py`**: Orchestration engine for managing commercial appointments and scheduling events within the Google Calendar ecosystem safely.
+- **`backup_manager.py`**: Critical utility for performing timestamped backups of the core lead database before performing mass write or update operations.
+- **`check_db_state.py`**: Developer diagnostic tool that provides an instant snapshot of lead counts, processing status, and overall database health.
 
 ---
-
-## Diagrama de orquestación SADD
-```mermaid
-graph TD
-    A[Orquestador central] --> B[Marketing automation]
-    A --> C[SEO manager]
-    A --> D[Web scraper]
-    A --> E[Web designer]
-    B --> B1[SMTP/IMAP]
-    B --> B2[WhatsApp/Messenger]
-    C --> C1[WP-CLI Publisher]
-    C --> C2[Fábrica de contenido IA]
-    D --> D1[Leads industriales]
-    D --> D2[Inteligencia de mercado]
-    E --> E1[Landing pages]
-    E --> E2[Dashboards Accountly]
-    subgraph "CRM V2 (Datos soberanos)"
-    F[(contactos.db)]
-    end
-    B & C & D --> F
-```
-
----
-
-## Ejecución técnica: prompts de comando (CLI)
-SADD se opera mediante directivas de consola de alta precisión. A continuación, se detallan los comandos disponibles para cada suite:
-
-### 1. Marketing Automation & Orquestación
-*   **Orquestador Dual (SMTP + Web Forms):**
-    `python marketing_automation/orchestrator.py`
-    *Configuración vía .env: SUBJECT, MESSAGE_BODY, EMAIL_LIST, DOMAINS_LIST.*
-*   **Extracción de leads (IMAP + Trello):**
-    `python marketing_automation/data_extraction.py`
-*   **Lanzador Secuencial de Campañas:**
-    `python marketing_automation/src/e-mail_marketing_campaigns/campaign_launcher.py`
-*   **Auditoría de Conectividad (Pre-flight):**
-    `python marketing_automation/src/e-mail_marketing_campaigns/preflight_audit.py`
-*   **Monitoreo de Rebotes IMAP:**
-    `python marketing_automation/src/e-mail_marketing_campaigns/imap_bot.py`
-
-### 2. SEO Manager & Content Factory
-*   **SEO Content Generator (Fase 1 - Extracción):**
-    `python seo_manager/seo-content-generator/seo_content_generator.py --sitemap <URL_SITEMAP> --phase 1`
-*   **SEO Content Generator (Fase 2 - IA Content):**
-    `python seo_manager/seo-content-generator/seo_content_generator.py --excel <ARCHIVO_EXCEL> --phase 2`
-*   **WordPress SEO Crawler:**
-    `python seo_manager/wordpress-seo-crawler/wordpress_seo_crawler.py <URL_SITIO> -m 100 -o reporte_seo.csv`
-
-### 3. Industrial Web Scrapers
-*   **Smart Research Assistant (Interactivo):**
-    `python web_scraper/smart-research-assistant/main.py`
-*   **Investigación de Competencia E-commerce:**
-    `python web_scraper/ecommercer-competitor-research/ecommerce_competitor_research.py`
-*   **Scraper de Kompass:**
-    `python web_scraper/kompass_web_scraper/kompass_scraper.py`
-*   **Scraper de Páginas Amarillas:**
-    `python web_scraper/paginasamarillas_web_scraper/paginasamarillas_web_scraper.py`
-*   **Crawler de Keywords Long-Tail:**
-    `python web_scraper/long-tail-keyword-crawler/src/main.py`
-
-### 4. Data Scrubbing & Mantenimiento
-*   **Limpieza Masiva de Base de Datos:**
-    `python data_scrubbing/main_scrubber.py`
-*   **Backup de Seguridad:**
-    `python data_scrubbing/db_backup.py`
-
-### 5. Web Design & Dashboards
-*   **Landing Page Generator:**
-    `python web_designer/landing-page-generator/landing-page-generator.py`
-*   **Accountly Financial Dashboard:**
-    `python web_designer/accountly/main.py`
-*   **Trello Workspace Extractor:**
-    `python trello/trello_extractor.py`
-
----
-
-## Marco legal y blindaje de responsabilidad
-SADD está diseñado para operar bajo los estándares más estrictos del Código civil y comercial de la nación (Argentina):
-*   Responsabilidad laboral: optimizamos tu tiempo mediante el concepto de aumento de capacidad, eliminando el laburo repetitivo sin descuidar tu juicio ético.
-*   Buena fe comercial (Art. 9): lógica programada para cumplir con la lealtad comercial en todas tus campañas de publicidad.
-*   Protección de datos (Ley 25.326): arquitectura pensada para que mantengás la soberanía de la información en tus servidores locales.
-
----
-
-## Valor comercial: ¿por qué invertir en SADD?
-*   Chau opex: olvidate de pagar suscripciones mensuales en dólares a plataformas de terceros.
-*   Escalabilidad al palo: procesá desde cientos hasta millones de datos con el mismo rigor técnico.
-*   Dueño de todo: sos el dueño del código, de los datos y de la infraestructura. Sin vueltas ni intermediarios.
-
----
-
-## Dirección técnica
-Esteban Selvaggi
-Digital architect & software engineer
-🌐 [selvaggiesteban.dev](https://selvaggiesteban.dev)
-🔗 [LinkedIn](https://www.linkedin.com/in/selvaggiesteban/)
-
----
-"SADD: transformamos el código fuente en el arma definitiva para que domines el mercado digital."
+**Engineering Excellence Standard** | Developed by Esteban Selvaggi | [selvaggiesteban.dev](https://selvaggiesteban.dev)

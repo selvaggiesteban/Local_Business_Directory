@@ -1,1 +1,0 @@
-Hola buen día, espero que este mensaje te encuentre bien ¿cómo estás?

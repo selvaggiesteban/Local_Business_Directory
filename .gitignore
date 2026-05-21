@@ -14,6 +14,19 @@ venv.bak/
 *.log
 *.sqlite
 *.db
+data/
+logs/
+evidence/
+appointment_setter/facebook_campaigns/chrome_automation/
+appointment_setter/facebook_campaigns/posting_log.txt
+
+# Temp/Draft data
+*.txt
+*.csv
+!requirements.txt
+!README.md
+!SKILL.md
+!.gitignore
 
 # OS generated files
 .DS_Store

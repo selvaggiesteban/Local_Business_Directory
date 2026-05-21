@@ -1,7 +1,0 @@
-requests
-beautifulsoup4
-rapidfuzz
-pandas
-pyyaml
-lxml
-python-dotenv
